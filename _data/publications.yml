@@ -21,11 +21,11 @@ main:
   #   notes: Oral Presentation
   #   image: ./assets/img/teaser_example.png
 
-  - title: "HardRace: A Dynamic Data Race Monitor for Production Use"
-    authors: Xundong Sun*, <strong>Zhuo Chen</strong>, Jingyang Shi, Yiyu Zhang, Peng Di, Fengwei Zhang, Jianhua Zhao, Zhiqiang Zuo
+  - title: "HardRace: A Data Race Monitor for Production Use"
+    authors: Xudong Sun*, <strong>Zhuo Chen</strong>, Jingyang Shi, Yiyu Zhang, Peng Di, Fengwei Zhang, Jianhua Zhao, Zhiqiang Zuo
     conference_short: Internetware'26
     conference: International Conference on Internetware, 2026.
-    pdf: https://arxiv.org/abs/2410.18412
+    pdf: assets/files/internetware26.pdf
     # notes: Oral Presentation
     image: assets/img/hardrace.png
 

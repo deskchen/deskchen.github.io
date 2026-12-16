@@ -4,6 +4,9 @@
 
 <ul style="margin:0 0 5px;">
   <li>
+    <span style="font-weight:bold;">Duke CompSci 512</span> <span style="color:gray;">Distributed Systems</span> (<a href="https://courses.cs.duke.edu/fall26/compsci512/">26Fall</a>)
+  </li>
+  <li>
     <span style="font-weight:bold;">Duke CompSci 310</span> <span style="color:gray;">Introduction to Operating Systems</span> (<a href="https://courses.cs.duke.edu/fall25/compsci310/index.html">25Fall</a>)
   </li>
   <!-- <li><a href="http://iccv2021.thecvf.com/"><autocolor>IEEE/CVF International Conference on Computer Vision (ICCV) 2021</autocolor></a></li>

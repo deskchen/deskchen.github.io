@@ -2,6 +2,7 @@
 title: Zhuo Chen
 position: PhD Student
 affiliation: Duke University
+affiliation_link: https://cs.duke.edu/
 email: zhuo.chen (at) duke.edu
 
 # Search Engine Optimization (SEO)
@@ -12,7 +13,7 @@ canonical: https://zhuochen.me/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/citations?hl=zh-CN&user=fT5o2sIAAAAJ
+google_scholar: https://scholar.google.com/citations?user=fT5o2sIAAAAJ
 cv_link: assets/files/cv.pdf
 github_link: https://github.com/deskchen
 email_link: mailto:zhuo.chen@duke.edu
